@@ -5,3 +5,4 @@ python-dotenv>=1.0.0
 flask>=3.0.0
 beautifulsoup4>=4.12
 gTTS>=2.5.0
+gunicorn>=23.0.0
